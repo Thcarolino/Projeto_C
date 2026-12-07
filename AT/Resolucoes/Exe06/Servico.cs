@@ -1,0 +1,67 @@
+using System;
+
+namespace PetShop.Resolucoes.Exe06
+{
+    public abstract class Servico
+    {
+        // Campos privados
+        private string nome;
+        private string categoria;
+        private int anoCriacao;
+        private string codigoServico;
+
+        // Propriedades públicas
+        public string Nome
+        {
+            get { return nome; }
+            set { nome = value; }
+        }
+
+        public string Categoria
+        {
+            get { return categoria; }
+            set { categoria = value; }
+        }
+
+        public int AnoCriacao
+        {
+            get { return anoCriacao; }
+            set
+            {
+                if (value <= DateTime.Now.Year)
+                {
+                    anoCriacao = value;
+                }
+            }
+        }
+
+        public string CodigoServico
+        {
+            get { return codigoServico; }
+            set { codigoServico = value; }
+        }
+
+        // Construtor
+        public Servico(string nome, string categoria,
+            int anoCriacao, string codigoServico)
+        {
+            this.nome = nome;
+            this.categoria = categoria;
+            this.codigoServico = codigoServico;
+
+            AnoCriacao = anoCriacao;
+        }
+        
+        // Método abstrato para descrever a disponibilidade do serviço
+        public abstract string DescreverDisponibilidade();
+
+        // Sobrescrita do método ToString
+        public override string ToString()
+        {
+            return $"Nome: {Nome}\n" +
+                   $"Categoria: {Categoria}\n" +
+                   $"Ano de criação: {AnoCriacao}\n" +
+                   $"Código do serviço: {CodigoServico}";
+        }
+    }
+}
