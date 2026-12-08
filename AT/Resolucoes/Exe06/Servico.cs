@@ -1,8 +1,9 @@
 using System;
+using PetShop.Resolucoes.Exe07;
 
 namespace PetShop.Resolucoes.Exe06
 {
-    public abstract class Servico
+    public abstract class Servico : IAgendavel
     {
         // Campos privados
         private string nome;
@@ -54,6 +55,9 @@ namespace PetShop.Resolucoes.Exe06
         
         // Método abstrato para descrever a disponibilidade do serviço
         public abstract string DescreverDisponibilidade();
+
+        // Método abstrato para verificar se o serviço pode ser agendado
+        public abstract bool PodeAgendar();
 
         // Sobrescrita do método ToString
         public override string ToString()

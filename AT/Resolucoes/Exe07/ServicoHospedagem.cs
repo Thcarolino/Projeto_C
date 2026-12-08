@@ -3,7 +3,7 @@ using PetShop.Resolucoes.Exe06;
 
 namespace PetShop.Resolucoes.Exe07
 {
-    public class ServicoHospedagem : Servico, IAgendavel
+    public class ServicoHospedagem : Servico
     {
         public DateTime DataPrevistaSaida { get; set; }
 
@@ -18,7 +18,7 @@ namespace PetShop.Resolucoes.Exe07
             CapacidadeAtingida = false;
         }
 
-        public bool PodeAgendar()
+        public override bool PodeAgendar()
         {
             return DataPrevistaSaida >= DateTime.Now
                 && !CapacidadeAtingida;

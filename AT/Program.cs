@@ -6,6 +6,9 @@ using PetShop.Resolucoes.Exe04;
 using PetShop.Resolucoes.Exe05;
 using PetShop.Resolucoes.Exe06;
 using PetShop.Resolucoes.Exe07;
+using PetShop.Resolucoes.Exe08;
+using PetShop.Resolucoes.Exe09;
+using PetShop.Resolucoes.Exe10;
 public class Program
 {
     public static void Main(string[] args)
@@ -62,17 +65,17 @@ public class Program
 
     public static void Exe08()
     {
-        // Adicione aqui o seu exercício 08.
+        TestePolimorfismo.Executar();
     }
 
     public static void Exe09()
     {
-        // Adicione aqui o seu exercício 09.
+        TesteTratamentoErros.Executar();
     }
 
     public static void Exe10()
     {
-        // Adicione aqui o seu exercício 10.
+        TesteMapaEstacoes.Executar();
     }
 
     public static void Exe11()

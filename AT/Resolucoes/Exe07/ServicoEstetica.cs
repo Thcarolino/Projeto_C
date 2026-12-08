@@ -2,7 +2,7 @@ using PetShop.Resolucoes.Exe06;
 
 namespace PetShop.Resolucoes.Exe07
 {
-    public class ServicoEstetica : Servico, IAgendavel
+    public class ServicoEstetica : Servico
     {
         public string EstacaoAtendimento { get; set; }
 
@@ -17,7 +17,7 @@ namespace PetShop.Resolucoes.Exe07
             EstacaoOcupada = false;
         }
 
-        public bool PodeAgendar()
+        public override bool PodeAgendar()
         {
             return !EstacaoOcupada;
         }
