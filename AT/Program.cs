@@ -10,6 +10,8 @@ using PetShop.Resolucoes.Exe08;
 using PetShop.Resolucoes.Exe09;
 using PetShop.Resolucoes.Exe10;
 using PetShop.Resolucoes.Exe11;
+using PetShop.Resolucoes.Exe12;
+using PetShop.Resolucoes.Exe13;
 public class Program
 {
     public static void Main(string[] args)
@@ -24,9 +26,9 @@ public class Program
         //Exe08();
         //Exe09();
         //Exe10();
-        Exe11();
+        //Exe11();
         //Exe12();
-        //Exe13();
+        Exe13();
     }
 
     public static void Exe01()
@@ -86,11 +88,11 @@ public class Program
 
     public static void Exe12()
     {
-        // Adicione aqui o seu exercício 12.
+        TesteRefatoracao.Executar();
     }
 
     public static void Exe13()
     {
-        // Adicione aqui o seu exercício 13.
+        SistemaPetShop.Executar();
     }
 }

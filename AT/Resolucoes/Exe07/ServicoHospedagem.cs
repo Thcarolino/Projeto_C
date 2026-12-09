@@ -1,5 +1,6 @@
 using System;
 using PetShop.Resolucoes.Exe06;
+using PetShop.Resolucoes.Exe09;
 
 namespace PetShop.Resolucoes.Exe07
 {
@@ -38,5 +39,24 @@ namespace PetShop.Resolucoes.Exe07
 
             return $"Disponível - Saída prevista: {DataPrevistaSaida:dd/MM/yyyy}";
         }
+
+        // Implementação do método Agendar
+        public override void Agendar()
+        {
+            if (CapacidadeAtingida)
+            {
+                throw new AtendimentoJaAgendadoException(
+                 "Não existem vagas disponíveis para hospedagem.");
+            }
+
+            if (!PodeAgendar())
+            {
+                throw new InvalidOperationException(
+                 "A data prevista de saída está expirada.");
+            }
+
+                 CapacidadeAtingida = true;
+        }
+
     }
 }

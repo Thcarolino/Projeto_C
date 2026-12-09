@@ -1,4 +1,5 @@
 using PetShop.Resolucoes.Exe06;
+using PetShop.Resolucoes.Exe09;
 
 namespace PetShop.Resolucoes.Exe07
 {
@@ -31,5 +32,18 @@ namespace PetShop.Resolucoes.Exe07
 
             return $"Em Atendimento - Estação: {EstacaoAtendimento}";
         }
+
+        // Implementação do método Agendar
+        public override void Agendar()
+        {
+            if (!PodeAgendar())
+            {
+                throw new AtendimentoJaAgendadoException(
+                 "A estação de atendimento já está ocupada.");
+            }
+
+                EstacaoOcupada = true;
+        }
+
     }
 }

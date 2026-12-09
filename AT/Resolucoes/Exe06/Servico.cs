@@ -62,6 +62,9 @@ namespace PetShop.Resolucoes.Exe06
 
         // Método abstrato para verificar se o serviço pode ser agendado
         public abstract bool PodeAgendar();
+        
+        // Método abstrato para agendar o serviço
+        public abstract void Agendar();
 
         // Sobrescrita do método ToString
         public override string ToString()
