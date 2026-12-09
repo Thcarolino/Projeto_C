@@ -9,6 +9,7 @@ using PetShop.Resolucoes.Exe07;
 using PetShop.Resolucoes.Exe08;
 using PetShop.Resolucoes.Exe09;
 using PetShop.Resolucoes.Exe10;
+using PetShop.Resolucoes.Exe11;
 public class Program
 {
     public static void Main(string[] args)
@@ -23,7 +24,7 @@ public class Program
         //Exe08();
         //Exe09();
         //Exe10();
-        //Exe11();
+        Exe11();
         //Exe12();
         //Exe13();
     }
@@ -80,7 +81,7 @@ public class Program
 
     public static void Exe11()
     {
-        // Adicione aqui o seu exercício 11.
+        TesteColecoes.Executar();
     }
 
     public static void Exe12()

@@ -1,8 +1,12 @@
 using System;
+using System.Text.Json.Serialization;
 using PetShop.Resolucoes.Exe07;
 
 namespace PetShop.Resolucoes.Exe06
 {
+[JsonPolymorphic(TypeDiscriminatorPropertyName = "TipoServico")]
+[JsonDerivedType(typeof(ServicoEstetica), "Estetica")]
+[JsonDerivedType(typeof(ServicoHospedagem), "Hospedagem")]
     public abstract class Servico : IAgendavel
     {
         // Campos privados

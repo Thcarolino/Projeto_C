@@ -1,0 +1,47 @@
+[
+  {
+    "TipoServico": "Estetica",
+    "EstacaoAtendimento": "Corredor A - Posi\u00E7\u00E3o 01",
+    "EstacaoOcupada": false,
+    "Nome": "Banho e Tosa",
+    "Categoria": "Est\u00E9tica",
+    "AnoCriacao": 2024,
+    "CodigoServico": "1234567890123"
+  },
+  {
+    "TipoServico": "Estetica",
+    "EstacaoAtendimento": "Corredor A - Posi\u00E7\u00E3o 02",
+    "EstacaoOcupada": true,
+    "Nome": "Banho Simples",
+    "Categoria": "Est\u00E9tica",
+    "AnoCriacao": 2022,
+    "CodigoServico": "1234567890124"
+  },
+  {
+    "TipoServico": "Estetica",
+    "EstacaoAtendimento": "Corredor B - Posi\u00E7\u00E3o 01",
+    "EstacaoOcupada": false,
+    "Nome": "Tosa Higi\u00EAnica",
+    "Categoria": "Est\u00E9tica",
+    "AnoCriacao": 2023,
+    "CodigoServico": "1234567890125"
+  },
+  {
+    "TipoServico": "Hospedagem",
+    "DataPrevistaSaida": "2026-12-11T23:41:55.2320383-05:00",
+    "CapacidadeAtingida": false,
+    "Nome": "Hospedagem Di\u00E1ria",
+    "Categoria": "Hospedagem",
+    "AnoCriacao": 2025,
+    "CodigoServico": "9876543210123"
+  },
+  {
+    "TipoServico": "Hospedagem",
+    "DataPrevistaSaida": "2026-12-13T23:41:55.2321175-05:00",
+    "CapacidadeAtingida": true,
+    "Nome": "Hospedagem Premium",
+    "Categoria": "Hospedagem",
+    "AnoCriacao": 2024,
+    "CodigoServico": "9876543210124"
+  }
+]
