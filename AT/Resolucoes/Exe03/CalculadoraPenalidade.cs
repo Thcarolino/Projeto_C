@@ -13,7 +13,19 @@ namespace PetShop.Resolucoes.Exe03
             while (true)
             {
                 Console.Write("\nInforme os dias de atraso (-1 para sair): ");
-                int diasAtraso = Convert.ToInt32(Console.ReadLine());
+
+                string? entrada = Console.ReadLine();
+
+                if (entrada == null)
+                {
+                    break;
+                }
+
+                if (!int.TryParse(entrada, out int diasAtraso))
+                {
+                    Console.WriteLine("Informe um número inteiro válido.");
+                    continue;
+                }
 
                 if (diasAtraso == -1)
                 {
@@ -27,7 +39,19 @@ namespace PetShop.Resolucoes.Exe03
                 }
 
                 Console.Write("Informe a quantidade de atrasos anteriores: ");
-                int atrasosAnteriores = Convert.ToInt32(Console.ReadLine());
+
+                entrada = Console.ReadLine();
+
+                if (entrada == null)
+                {
+                    break;
+                }
+
+                if (!int.TryParse(entrada, out int atrasosAnteriores))
+                {
+                    Console.WriteLine("Informe um número inteiro válido.");
+                    continue;
+                }
 
                 if (atrasosAnteriores < 0)
                 {
@@ -64,7 +88,7 @@ namespace PetShop.Resolucoes.Exe03
                 Console.WriteLine($"Situação do tutor: {situacao}");
             }
 
-            Console.WriteLine("\nSistema encerrado.");
+            Console.WriteLine("\nConsulta de penalidades encerrada.");
         }
     }
 }

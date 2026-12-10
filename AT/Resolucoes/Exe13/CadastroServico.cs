@@ -70,7 +70,7 @@ namespace PetShop.Resolucoes.Exe13
 
             if (tipo == "1")
             {
-                Console.Write("Estação de atendimento: ");
+                Console.Write("Estação de atendimento (A-01 até C-04):  ");
                 string? estacao = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(estacao))
@@ -78,6 +78,23 @@ namespace PetShop.Resolucoes.Exe13
                     Console.WriteLine("Estação inválida!");
                     return;
                 }
+
+
+estacao = estacao.Trim().ToUpperInvariant();
+
+if (estacao.Length != 4
+    || estacao[0] < 'A'
+    || estacao[0] > 'C'
+    || estacao[1] != '-'
+    || estacao[2] != '0'
+    || estacao[3] < '1'
+    || estacao[3] > '4')
+{
+    Console.WriteLine(
+        "Estação inválida! Utilize o formato A-01 até C-04.");
+
+    return;
+}
 
                 novoServico = new ServicoEstetica(
                     nome.Trim(),

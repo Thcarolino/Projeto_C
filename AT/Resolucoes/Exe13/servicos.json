@@ -1,0 +1,47 @@
+[
+  {
+    "TipoServico": "Estetica",
+    "EstacaoAtendimento": "A-01",
+    "EstacaoOcupada": true,
+    "Nome": "Banho e Tosa",
+    "Categoria": "Est\u00E9tica",
+    "AnoCriacao": 2023,
+    "CodigoServico": "1234567890123"
+  },
+  {
+    "TipoServico": "Estetica",
+    "EstacaoAtendimento": "A-02",
+    "EstacaoOcupada": false,
+    "Nome": "Banho simples",
+    "Categoria": "Est\u00E9tica",
+    "AnoCriacao": 2024,
+    "CodigoServico": "1234567890124"
+  },
+  {
+    "TipoServico": "Estetica",
+    "EstacaoAtendimento": "A-01",
+    "EstacaoOcupada": true,
+    "Nome": "Tosa Higi\u00EAnica",
+    "Categoria": "Est\u00E9tica",
+    "AnoCriacao": 2025,
+    "CodigoServico": "1234567890125"
+  },
+  {
+    "TipoServico": "Hospedagem",
+    "DataPrevistaSaida": "2026-12-25T23:59:59.9999999",
+    "CapacidadeAtingida": true,
+    "Nome": "Hospedagem Di\u00E1ria",
+    "Categoria": "Hospedagem",
+    "AnoCriacao": 2025,
+    "CodigoServico": "1234567890127"
+  },
+  {
+    "TipoServico": "Hospedagem",
+    "DataPrevistaSaida": "2026-12-30T23:59:59.9999999",
+    "CapacidadeAtingida": false,
+    "Nome": "Hospedagem Premium",
+    "Categoria": "Hospedagem",
+    "AnoCriacao": 2023,
+    "CodigoServico": "1234567890129"
+  }
+]
